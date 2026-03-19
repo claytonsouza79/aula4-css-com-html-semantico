@@ -1,0 +1,158 @@
+/* ================================
+   RESET & BASE
+   ================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f0c29;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* ================================
+   HEADER
+   ================================ */
+.header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* ================================
+   NAVBAR
+   ================================ */
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+    flex-wrap: wrap;               /* CORRIGIDO: evita overflow em telas pequenas */
+    padding: 0;                    /* CORRIGIDO: remove padding padrão do ul */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #00c6ff;
+}
+
+/* ================================
+   MAIN / CONTAINER DE CARDS
+   — estava totalmente ausente no CSS original
+   ================================ */
+main {
+    padding: 40px 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ================================
+   CARDS
+   — estavam totalmente ausentes no CSS original
+   ================================ */
+.card {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: transform 0.3s, background 0.3s, border-color 0.3s;
+    backdrop-filter: blur(8px);
+}
+
+.box:hover {
+    transform: translateY(-8px);
+    background: rgba(0, 198, 255, 0.1);
+    border-color: #00c6ff;
+}
+
+.content h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.15);
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* ÍCONES — estavam referenciados no HTML mas ausentes no CSS */
+.icon {
+    font-size: 2.2rem;
+    color: #00c6ff;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.content p {
+    font-size: 0.95rem;
+    opacity: 0.75;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.content a {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #00c6ff;
+    color: #00c6ff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.3s, color 0.3s;
+}
+
+.content a:hover {
+    background: #00c6ff;
+    color: #0f0c29;
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
